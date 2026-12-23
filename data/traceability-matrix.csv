@@ -1,0 +1,7 @@
+Asset,Risk,Attack / Threat,Mitigation,Implementation,Verification
+AST-002 File Server,Critical 9,Ransomware,"Offline backups, least privilege",Department shares,Share tests
+AST-015 Microsoft 365,Critical 9,Phishing,"MFA, filtering, training",Identity controls,SET evidence
+AST-025 Employee Accounts,Critical 9,Phishing + weak passwords,"Password policy, lockout, MFA",AD + GPOs,Lockout test
+AST-026 Admin Accounts,High,Privilege abuse,"Separate admins, least privilege",Admin_Accounts OU,Least-privilege test
+AST-027 Source Code Repository,High,Code theft,"Protected branches, secret scanning",Operations access control,Mitigation matrix
+AST-028 Client Project Data,High,Data leakage,"Per-project permissions, encryption",Operations shares,Share tests
