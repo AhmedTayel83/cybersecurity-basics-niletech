@@ -1,0 +1,13 @@
+Dimension,Score,Level,Definition
+Likelihood,1,Low,Unlikely
+Likelihood,2,Medium,Possible
+Likelihood,3,High,Relatively likely
+Impact,1,Low,Limited effect on business operations
+Impact,2,Medium,Noticeable disruption or damage
+Impact,3,High,"Severe effect on operations, information, or essential services"
+Risk Level,1–2,Low,Low priority; maintain appropriate controls
+Risk Level,3–4,Medium,Address through planned controls and monitoring
+Risk Level,6,High,Prioritize treatment and verify controls
+Risk Level,9,Critical,Highest priority for treatment and management attention
+Formula,Risk Score = Likelihood × Impact,,
+Note,"Only scores 1, 2, 3, 4, 6, and 9 are possible with this 1–3 scale.",,

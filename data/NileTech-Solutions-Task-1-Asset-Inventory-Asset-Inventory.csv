@@ -1,0 +1,46 @@
+NileTech Solutions - Asset Inventory,,,,,,
+"Task 1: Company Design + Asset Inventory  |  Cairo, Egypt  |  65 employees  |  7 departments  |  28 asset types  |  Total quantity 299",,,,,,
+Asset ID,Asset Name,Category,Department Owner,Quantity,Location,Description / Business Use
+AST-001,Domain Controller,Servers,IT Department,1,Server Room,"Manages domain authentication, user accounts, and centralized directory services."
+AST-002,File Server,Servers,IT Department,1,Server Room,Stores and manages shared company files and departmental documents.
+AST-003,Database Server,Servers,IT Department,1,Server Room,Hosts company databases used by internal applications and business systems.
+AST-004,Web Server,Servers,IT Department,1,Server Room,Hosts the company's website and web-based services.
+AST-005,Backup Server,Servers,IT Department,1,Server Room,Stores backup copies of important company systems and information.
+AST-006,Router,Network Devices,IT Department,1,Server Room,Connects the company network to the Internet and manages network traffic routing.
+AST-007,Firewall,Network Devices,IT Department,1,Server Room,Provides network traffic filtering and perimeter security functions.
+AST-008,Network Switches,Network Devices,IT Department,4,Network Cabinets,"Connect computers, servers, printers, and other devices within the local network."
+AST-009,Wi-Fi Access Points,Network Devices,IT Department,4,Office Areas,Provide wireless network connectivity throughout the headquarters.
+AST-010,VPN Gateway,Network Devices,IT Department,1,Server Room (network edge),Provides secure remote network connectivity for authorized employees.
+AST-011,Employee Laptops,End-user Devices,Multiple Departments,50,Employee Workstations,"Portable computers used for daily work, communication, software development, and business applications."
+AST-012,Desktop PCs,End-user Devices,Multiple Departments,15,Employee Workstations,"Desktop computers used for office work, administration, and departmental activities."
+AST-013,Network Printers,End-user Devices,Multiple Departments,5,Office Areas,"Used to print business documents, reports, contracts, and administrative records."
+AST-014,Windows Server,Software / Applications,IT Department,5,Server Infrastructure,Server operating system running the company's five servers (AST-001 to AST-005) and providing infrastructure services. (5 instances)
+AST-015,Microsoft 365,Software / Applications,All Departments,65,Cloud Service,"The company's sole email platform (Exchange Online) plus document editing, collaboration, and productivity applications. (65 user licenses)"
+AST-016,ERP System,Software / Applications,Finance Department,1,Company Network,"Supports business processes such as accounting, financial management, and resource planning. (1 system)"
+AST-017,CRM System,Software / Applications,Sales and Marketing,1,Company Network,"Manages customer information, sales activities, and customer relationship records. (1 system)"
+AST-018,Antivirus Software,Software / Applications,IT Department,65,Employee Devices,Provides malware detection and protection for company computers. (65 user licenses)
+AST-019,Customer Database,Data Assets,Sales and Marketing,1,Database Server,"Contains customer details, contact information, service history, and business relationships."
+AST-020,Financial Records,Data Assets,Finance Department,1,File Server,"Contains accounting information, invoices, payment records, and financial reports."
+AST-021,Employee Records,Data Assets,Human Resources (HR),1,File Server,"Contains employee personal information, employment details, attendance, and HR documents."
+AST-022,Contracts,Data Assets,Top Management,1,File Server,"Stores client agreements, service contracts, partnership agreements, and legal documents."
+AST-023,Project Management Software,Software / Applications,Operations,1,Company Network,"Supports project planning, task tracking, and coordination of client service delivery. (1 system)"
+AST-024,HR Management System,Software / Applications,Human Resources (HR),1,Company Network,"Supports employee records management, attendance tracking, and HR administration. (1 system)"
+AST-025,Employee User Accounts,Identity / Access,IT Department,65,Active Directory / Domain,"Individual login accounts used by employees to authenticate to company systems, email, and business applications. (65)"
+AST-026,Privileged / Admin Accounts,Identity / Access,IT Department,3,Active Directory / Domain,"High-privilege accounts used by IT staff to administer servers, network devices, and Active Directory. (3)"
+AST-027,Source Code Repository,Software / Applications,Operations,1,Company Network / Cloud Git Service,"Stores the source code of client and internal software projects, with version history and developer access control. (1 system)"
+AST-028,Client Project Data,Data Assets,Operations,1,File Server / Project Storage,"Contains client project files, deliverables, requirements, and data shared by clients during engagements."
+,TOTAL  (28 asset types),,,,,"Software quantity counts server instances, licenses / systems (Windows Server: 5 instances; Microsoft 365 and Antivirus: 65 licenses each). Identity/Access counts user and admin accounts, not devices."
+Asset Distribution Summary,,,,,,
+Category,Asset Types,Total Quantity,Notes,,,
+Servers,5,5,"Domain Controller, File, Database, Web, and Backup servers.",,,
+Network Devices,5,11,"Router, Firewall, 4 Switches, 4 Wi-Fi Access Points, VPN Gateway.",,,
+End-user Devices,3,70,"50 Laptops + 15 Desktop PCs = 65 employee devices, plus 5 Printers.",,,
+Software / Applications,8,140,Windows Server (5 instances) + Microsoft 365 (65) + Antivirus (65) + 5 single systems.,,,
+Data Assets,5,5,"Customer Database, Financial Records, Employee Records, Contracts, Client Project Data.",,,
+Identity / Access,2,68,Employee User Accounts (65) and Privileged / Admin Accounts (3).,,,
+TOTAL,28,299,28 asset types; total quantity 299.,,,
+Notes:,,,,,,
+"Software quantities represent server instances, license sets, user licenses, or system instances rather than individual software installations. Windows Server runs on the company's five servers (5 instances); actual licensing requirements depend on the server hardware specifications and licensing model.",,,,,,
+"Microsoft 365 (AST-015) is the company's sole email and collaboration platform (Exchange Online). There is no separate on-premises email server, keeping email security policies and filtering centralized.",,,,,,
+"Identity / Access (AST-025, AST-026) represents employee and administrator accounts explicitly, since later project tasks (phishing and password-attack simulations) target these accounts rather than hardware. Source Code Repository (AST-027) and Client Project Data (AST-028), owned by Operations, are the company's core product and client assets.",,,,,,
+"Scope: Task 1 only - Company Design + Asset Inventory. No risk assessment, asset criticality classification, threat analysis, mitigation strategies, or Active Directory configuration.",,,,,,

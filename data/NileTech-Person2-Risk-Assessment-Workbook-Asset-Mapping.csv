@@ -1,0 +1,29 @@
+Asset ID,Asset Name,Responsible Owner,Beneficiary / User Departments
+AST-001,Domain Controller,IT,All departments
+AST-002,File Server,IT,All departments
+AST-003,Database Server,IT,Departments using internal systems and databases
+AST-004,Web Server,IT,Website users and relevant business teams
+AST-005,Backup Server,IT,All departments
+AST-006,Router,IT,All departments
+AST-007,Firewall,IT,All departments
+AST-008,Network Switches,IT,All departments
+AST-009,Wi-Fi Access Points,IT,Employees and authorized wireless users
+AST-010,VPN Gateway,IT,Authorized remote employees
+AST-011,Employee Laptops,Multiple Departments,Assigned employees across departments
+AST-012,Desktop PCs,Multiple Departments,Assigned employees across departments
+AST-013,Network Printers,Multiple Departments,Departments using shared printers
+AST-014,Windows Server,IT,Departments relying on server-hosted services
+AST-015,Microsoft 365,All Departments,All departments
+AST-016,ERP System,Finance,Finance primarily
+AST-017,CRM System,Sales and Marketing,Sales and Marketing
+AST-018,Antivirus Software,IT,All departments / protected endpoints
+AST-019,Customer Database,Sales and Marketing,Sales and Marketing; other approved users if applicable
+AST-020,Financial Records,Finance,Finance; Top Management when authorized
+AST-021,Employee Records,HR,HR; Top Management when authorized
+AST-022,Contracts,Top Management,Top Management and departments involved in contracts
+AST-023,Project Management Software,Operations,Operations and project teams
+AST-024,HR Management System,HR,HR
+AST-025,Employee User Accounts,IT,All departments
+AST-026,Privileged / Admin Accounts,IT,IT Department
+AST-027,Source Code Repository,Operations,Operations (software delivery teams) and IT
+AST-028,Client Project Data,Operations,Operations and project teams; Top Management when authorized

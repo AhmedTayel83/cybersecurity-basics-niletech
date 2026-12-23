@@ -1,0 +1,29 @@
+Asset ID,Asset Name,Responsible Owner,Beneficiary / User Departments,Criticality,Potential Threat,Likelihood (1-3),Impact (1-3),Risk Score,Risk Level,Potential Business Impact
+AST-001,Domain Controller,IT,All departments,Critical,Unauthorized Access / Credential Theft,2,3,,,"Central authentication and identity services may be disrupted or compromised, affecting access across all departments."
+AST-002,File Server,IT,All departments,Critical,Ransomware,3,3,,,"Company files and shared departmental documents may become unavailable or encrypted, stopping daily work."
+AST-003,Database Server,IT,Departments using internal systems and databases,Critical,Unauthorized Access / Data Exfiltration,2,3,,,Unauthorized access may expose or alter data supporting internal systems.
+AST-004,Web Server,IT,Website users and relevant business teams,High,DDoS / Web Application Attack,2,2,,,"Website or web-based services may become unavailable or defaced, harming customer trust."
+AST-005,Backup Server,IT,All departments,Critical,Ransomware / Backup Deletion,2,3,,,Loss of accessible backups may prevent recovery after an incident and turn a recoverable attack into a permanent loss.
+AST-006,Router,IT,All departments,High,Unauthorized Access / Configuration Tampering,2,3,,,An attacker who controls the router may redirect or intercept traffic and interrupt connectivity.
+AST-007,Firewall,IT,All departments,Critical,Rule Bypass / Unauthorized Access,2,3,,,Bypassed or weakened rules may expose internal systems to the Internet or interrupt legitimate traffic.
+AST-008,Network Switches,IT,All departments,Medium,MAC Flooding / VLAN Hopping,2,2,,,An attacker on the LAN may bypass network segmentation or intercept traffic between devices.
+AST-009,Wi-Fi Access Points,IT,Employees and authorized wireless users,Medium,Evil Twin / Unauthorized Wireless Access,2,2,,,A rogue access point may trick employees into connecting and expose their traffic and credentials.
+AST-010,VPN Gateway,IT,Authorized remote employees,High,Credential Stuffing / Unauthorized Access,2,3,,,Compromised VPN access may give an attacker a direct path into the internal network.
+AST-011,Employee Laptops,Multiple Departments,Assigned employees across departments,High,Malware (phishing-delivered),3,2,,,"Malware may disrupt employee work, steal locally stored data, or spread to shared systems."
+AST-012,Desktop PCs,Multiple Departments,Assigned employees across departments,High,Malware,2,2,,,Compromise may disrupt workstation use or expose accessible information.
+AST-013,Network Printers,Multiple Departments,Departments using shared printers,Low,Unauthorized Access / Data Exposure,2,1,,,Printed documents or stored print jobs may be exposed; operational impact is usually limited.
+AST-014,Windows Server,IT,Departments relying on server-hosted services,High,Exploitation of Unpatched Vulnerabilities / Malware,2,3,,,Server compromise may disrupt infrastructure services and provide a foothold for lateral movement.
+AST-015,Microsoft 365,All Departments,All departments,High,Phishing / Account Compromise,3,3,,,Compromised accounts may expose documents and email and disrupt organization-wide collaboration.
+AST-016,ERP System,Finance,Finance primarily,High,Unauthorized Access / Data Modification,2,3,,,Unauthorized changes may affect financial and resource-management processes.
+AST-017,CRM System,Sales and Marketing,Sales and Marketing,High,Data Breach,2,3,,,Customer and sales information may be exposed or altered.
+AST-018,Antivirus Software,IT,All departments / protected endpoints,High,Tampering / Protection Disabling,2,2,,,Malware that disables protection may spread undetected across endpoints.
+AST-019,Customer Database,Sales and Marketing,Sales and Marketing; other approved users if applicable,Critical,Data Breach / Exfiltration,2,3,,,"Customer information may be exposed, affecting confidentiality, customer trust, and legal obligations."
+AST-020,Financial Records,Finance,Finance; Top Management when authorized,Critical,Data Modification / Ransomware,2,3,,,Altered or exposed financial records may affect reporting and business decisions.
+AST-021,Employee Records,HR,HR; Top Management when authorized,Critical,Data Breach,2,3,,,Personal and employment information may be exposed.
+AST-022,Contracts,Top Management,Top Management and departments involved in contracts,High,Unauthorized Access / Exfiltration,2,2,,,"Confidential agreements may be exposed or altered, creating legal and commercial risk."
+AST-023,Project Management Software,Operations,Operations and project teams,Medium,Unauthorized Access / Data Deletion,2,2,,,"Task and project information may become unavailable, delaying delivery."
+AST-024,HR Management System,HR,HR,High,Unauthorized Access,2,3,,,Unauthorized access may expose or affect employee administration records.
+AST-025,Employee User Accounts,IT,All departments,High,Credential Compromise (Phishing / Weak Password),3,3,,,"Compromised employee accounts may allow unauthorized access to email, files, and business applications across departments."
+AST-026,Privileged / Admin Accounts,IT,IT Department,Critical,Privilege Escalation / Credential Theft,2,3,,,"Compromise of an administrative account could allow full control over servers, network devices, and Active Directory."
+AST-027,Source Code Repository,Operations,Operations (software delivery teams) and IT,Critical,Unauthorized Repository Access / Code Theft,2,3,,,"Stolen or tampered source code may expose client systems, leak secrets, and destroy client trust."
+AST-028,Client Project Data,Operations,Operations and project teams; Top Management when authorized,Critical,Data Breach / Exfiltration,2,3,,,Exposure of client project data may breach contracts and cause legal and reputational damage.

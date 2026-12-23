@@ -1,0 +1,29 @@
+Asset ID,Asset Name,Criticality,Classification Rationale
+AST-001,Domain Controller,Critical,Central identity and authentication services; disruption may affect domain access for the whole company.
+AST-002,File Server,Critical,Stores shared company files and departmental documents used by every department.
+AST-003,Database Server,Critical,Supports internal systems and business data processing.
+AST-004,Web Server,High,Hosts company web services; impact is significant but potentially bounded.
+AST-005,Backup Server,Critical,Supports recovery of important systems and information after an incident.
+AST-006,Router,High,Provides routing and external connectivity for the whole headquarters.
+AST-007,Firewall,Critical,Enforces network traffic filtering and boundary protection.
+AST-008,Network Switches,Medium,Connects endpoints and infrastructure to internal networks; one switch affects only its segment.
+AST-009,Wi-Fi Access Points,Medium,Provides wireless connectivity; wired access remains available as a workaround.
+AST-010,VPN Gateway,High,Supports secure remote access for authorized employees.
+AST-011,Employee Laptops,High,Employee work devices may contain or access business information and leave the office.
+AST-012,Desktop PCs,High,Supports daily office activities and accesses the same business systems as laptops.
+AST-013,Network Printers,Low,Supports printing workflows; most digital tasks can continue if a printer is unavailable.
+AST-014,Windows Server,High,Runs the server operating environment behind the company's infrastructure services.
+AST-015,Microsoft 365,High,"Organization-wide email, collaboration, and document access for all 65 employees."
+AST-016,ERP System,High,Supports finance and resource-management processes.
+AST-017,CRM System,High,Supports customer relationship and sales processes.
+AST-018,Antivirus Software,High,Provides endpoint malware protection coverage for all employee devices.
+AST-019,Customer Database,Critical,Contains customer information and business relationship records.
+AST-020,Financial Records,Critical,Contains sensitive accounting and financial information.
+AST-021,Employee Records,Critical,Contains personal and employment information protected by privacy obligations.
+AST-022,Contracts,High,Contains confidential legal and commercial agreements.
+AST-023,Project Management Software,Medium,Supports project coordination and delivery tracking; work can continue temporarily without it.
+AST-024,HR Management System,High,Processes the same sensitive employee data classified as Critical in AST-021.
+AST-025,Employee User Accounts,High,"Identity underlying access to email, files, and business applications across all departments."
+AST-026,Privileged / Admin Accounts,Critical,"Administrative access to servers, network devices, and Active Directory; compromise could affect the whole domain."
+AST-027,Source Code Repository,Critical,The company's core product asset; theft or tampering harms clients and enables supply-chain attacks.
+AST-028,Client Project Data,Critical,Confidential client-owned information held under contractual obligations.
