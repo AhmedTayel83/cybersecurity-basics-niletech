@@ -47,7 +47,6 @@ flowchart LR
 ├── workbooks/       # Original workbooks (XLSX)
 ├── presentation/    # Final 11-slide presentation (PPTX)
 ├── scripts/         # Complete-AD-Provisioning.ps1
-├── assets/          # Cropped evidence screenshots embedded in docs
 ├── evidence/        # Original full screenshots, unedited, matching the recordings
 └── videos/person7/  # 10 GPO configuration & verification recordings
 ```

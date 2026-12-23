@@ -85,7 +85,7 @@ NileTech Solutions follows a hierarchical organizational structure. Top Manageme
 
 All six operational departments report to Top Management. This structure provides clear reporting relationships and departmental responsibilities.
 
-![Evidence](../assets/01/image1.png)
+![Evidence](../evidence/original/01/01-original.png)
 
 Figure 1: Organizational Chart of NileTech Solutions
 
@@ -113,7 +113,7 @@ Software quantities represent server instances, license sets, user licenses, or 
 
 Microsoft 365 (AST-015) is the company's sole email and collaboration platform, providing Exchange Online email together with document editing and productivity applications. The company operates no separate on-premises email server, which keeps email security policies, filtering, and account protection centralized in one platform.
 
-![Evidence](../assets/01/image2.png)
+![Evidence](../evidence/original/01/02-original.png)
 
 Figure 2: Simplified Network Topology of NileTech Solutions
 

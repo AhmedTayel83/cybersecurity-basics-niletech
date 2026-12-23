@@ -207,3 +207,17 @@ The lab currently contains two representative fictional accounts per department 
 9. Scope Confirmation
 
 This document covers only Person 6's deliverable: Virtual Machine preparation, static IP configuration, Active Directory Domain Services (AD DS) and DNS installation, promotion of DC01 to Domain Controller for niletech.local, creation of Organizational Units, provisioning of Security Groups and User/Admin accounts, and membership verification. It does not include company profiling or asset inventory (Person 1), risk assessment (Person 2), phishing or dictionary-attack simulations (Person 3 and Person 4), mitigation matrix authoring (Person 5), or Group Policy configuration and security testing (Person 7).
+
+## Evidence Screenshots (original)
+
+![Evidence 1](../evidence/original/06/01-original.png)
+
+![Evidence 2](../evidence/original/06/02-original.png)
+
+![Evidence 3](../evidence/original/06/03-original.png)
+
+![Evidence 4](../evidence/original/06/04-original.png)
+
+![Evidence 5](../evidence/original/06/05-original.png)
+
+![Evidence 6](../evidence/original/06/06-original.png)

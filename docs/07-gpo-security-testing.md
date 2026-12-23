@@ -26,27 +26,27 @@ Verification required: Scope note: password and lockout settings for domain acco
 
 # 3. Configuration Evidence
 
-![Evidence](../assets/07/image1.png)
+![Evidence](../evidence/original/07/01-original.png)
 
 Figure 1: NT-LeastPrivilege — Administrators (built-in) preference item, Action: Update.
 
-![Evidence](../assets/07/image2.png)
+![Evidence](../evidence/original/07/04-original.png)
 
 Figure 2: NT-User-Restrictions — Control Panel access prohibited (Enabled).
 
-![Evidence](../assets/07/image3.png)
+![Evidence](../evidence/original/07/05-original.png)
 
 Figure 3: NT-User-Restrictions — command prompt and registry editing prevented (Enabled).
 
-![Evidence](../assets/07/image4.png)
+![Evidence](../evidence/original/07/09-original.png)
 
 Figure 4: Password Policy — history 5, max age 90 days, min age 1 day, minimum length 8, complexity enabled.
 
-![Evidence](../assets/07/image5.png)
+![Evidence](../evidence/original/07/10-original.png)
 
 Figure 5: Account Lockout Policy — 15-minute duration, 5 invalid attempts, 15-minute reset counter.
 
-![Evidence](../assets/07/image6.png)
+![Evidence](../evidence/original/07/06-original.png)
 
 Figure 6: NT-Security-Auditing — Credential Validation audited for Success and Failure.
 
@@ -65,15 +65,15 @@ Figure 6: NT-Security-Auditing — Credential Validation audited for Success and
 | T9 | Audit events recorded | Logon failures/lockouts visible in Event Viewer Security log | Video 09 | Pass |
 | T10 | Audit policy configuration | Advanced audit subcategories configured as designed | Video 10 | Pass |
 
-![Evidence](../assets/07/image7.png)
+![Evidence](../evidence/original/07/11-video-password-rejected.png)
 
 Figure 7: Weak-password creation rejected by Active Directory policy (from Video 02).
 
-![Evidence](../assets/07/image8.png)
+![Evidence](../evidence/original/07/12-video-registry-blocked.png)
 
 Figure 8: Registry editor blocked for the standard user (from Video 05).
 
-![Evidence](../assets/07/image9.png)
+![Evidence](../evidence/original/07/13-video-department-shares.png)
 
 Figure 9: Department shares visible from the client at 192.168.10.10 (from Video 08).
 

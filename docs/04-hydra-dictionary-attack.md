@@ -45,11 +45,11 @@ Re-run the identical Hydra attack and record the new result for comparison.
 
 The SSH service was enabled and started (sudo systemctl enable --now ssh). The status command confirmed the service was active (running) and listening on port 22.
 
-![Evidence](../assets/04/51bc377585b7eaa92b97ef5a4d6662875041d609.png)
+![Evidence](../evidence/original/04/01-original.png)
 
 Figure 1 — SSH service confirmed active (running) on the Kali VM
 
-![Evidence](../assets/04/ae1672c581b88c128d3c479bd49349d154dbba3f.png)
+![Evidence](../evidence/original/04/02-original.png)
 
 Figure 2 — Confirming the machine's IP address (192.168.56.101) on the isolated host-only network
 
@@ -57,11 +57,11 @@ Figure 2 — Confirming the machine's IP address (192.168.56.101) on the isolate
 
 A local test account, testuser, was created with sudo useradd -m testuser, and a deliberately weak password (123456) was assigned with sudo passwd testuser.
 
-![Evidence](../assets/04/8937c2acbb2a2146615b0040de0a34e5d6fa9281.png)
+![Evidence](../evidence/original/04/03-original.png)
 
 Figure 3 — Weak password (123456) set for the test account
 
-![Evidence](../assets/04/edf1f322f8120d787a134945c33e7225d1b9808b.png)
+![Evidence](../evidence/original/04/04-original.png)
 
 Figure 4 — Manual SSH login confirming the account and password work as expected
 
@@ -69,7 +69,7 @@ Figure 4 — Manual SSH login confirming the account and password work as expect
 
 A small wordlist (weak_passwords.txt) of 9 common/weak passwords was created, with the correct password (123456) as the first entry, to simulate a dictionary attack. Because the correct entry is first and Hydra runs its guesses in parallel tasks, success in this run was effectively guaranteed; a larger wordlist with the password deeper in the list, plus a strong-passphrase account for comparison, would measure the protection more realistically.
 
-![Evidence](../assets/04/6734424e88cd52a4f45318ca08e560970f807baa.png)
+![Evidence](../evidence/original/04/05-original.png)
 
 Figure 5 — Weak-password wordlist used by Hydra
 
@@ -77,7 +77,7 @@ Figure 5 — Weak-password wordlist used by Hydra
 
 Hydra was run against the SSH service with the command: hydra -l testuser -P weak_passwords.txt ssh://127.0.0.1. The correct password was recovered successfully and immediately.
 
-![Evidence](../assets/04/40f088f891274ddded1d9e3942405dd7e78064cb.png)
+![Evidence](../evidence/original/04/06-original.png)
 
 Figure 6 — Hydra successfully recovers the password "123456" in approximately 5 seconds (no protection in place)
 
@@ -85,7 +85,7 @@ Figure 6 — Hydra successfully recovers the password "123456" in approximately 
 
 Two iptables rules were added to the INPUT chain on port 22: the first rule logs each new connection attempt per source IP; the second rule drops any source IP that makes 4 or more new connection attempts within a 60-second window.
 
-![Evidence](../assets/04/34419c1fb2c702b3acac15ef522c035b1c78ddfc.png)
+![Evidence](../evidence/original/04/07-original.png)
 
 Figure 7 — iptables rules confirmed in the INPUT chain (SET / DROP after 4 attempts in 60s)
 
@@ -93,13 +93,13 @@ Figure 7 — iptables rules confirmed in the INPUT chain (SET / DROP after 4 att
 
 The identical Hydra command was run again against the same account. The attack still eventually recovered the password — expected here, since the correct entry was first in the 9-entry wordlist, Hydra guesses in parallel, and a small number of connections are always allowed before the rate-limit threshold is reached — but took roughly 6 times longer than the unprotected attempt: 33 seconds versus 5 seconds.
 
-![Evidence](../assets/04/fb69ba0ab49bebe78fdeada8816ffcbaf4557a4c.png)
+![Evidence](../evidence/original/04/08-original.png)
 
 Figure 8 — Hydra re-run after protection: same result, but ~33 seconds instead of ~5 seconds
 
 Checking the iptables packet counters confirms the firewall actively dropped traffic during the second attack: 63 packets matched the DROP rule, out of 66 new-connection packets recorded by the SET rule. These are packet counts, inflated by Hydra's connection retries, not counts of login attempts.
 
-![Evidence](../assets/04/1e3e74af0efe95433c07df7361fb7742a884225d.png)
+![Evidence](../evidence/original/04/09-original.png)
 
 Figure 9 — iptables counters show 63 packets dropped by the rate-limiting rule during the second attack
 

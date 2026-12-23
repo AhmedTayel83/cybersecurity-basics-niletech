@@ -46,27 +46,27 @@ Once launched, SET served the cloned login page on port 80 of the attacker's IP 
 
 Step 1 — Network isolation. The Kali VM's network adapter was set to Host-only Adapter in VirtualBox, disconnecting it from the internet while keeping it reachable from the host.
 
-![Evidence](../assets/03/image1.png)
+![Evidence](../evidence/original/03/01-original.png)
 
 Step 2 — Confirming the attacker IP. ip a inside Kali showed the host-only interface address 192.168.56.101/24, confirmed reachable from the host via ping.
 
-![Evidence](../assets/03/image2.png)
+![Evidence](../evidence/original/03/02-original.png)
 
 Step 3 — Launching the Credential Harvester. SEToolkit's Web Templates option was used with the built-in Google template, POST-back IP 192.168.56.101. SET confirmed the harvester was running on port 80.
 
-![Evidence](../assets/03/image3.png)
+![Evidence](../evidence/original/03/03-original.png)
 
 Step 4 — The cloned page, as seen by the "victim". From the host browser, http://192.168.56.101 loaded a cloned Google sign-in page rather than the real google.com — the address bar shows the attacker's own IP and a "Not secure" warning, both are the detection cues a real user should notice. In the company scenario the same cues would apply to a cloned NileTech portal or Microsoft 365 page: the domain would not be the company's real domain and the connection would not be a valid HTTPS session.
 
-![Evidence](../assets/03/image4.png)
+![Evidence](../evidence/original/03/04-original.png)
 
 Step 5 — Capturing submitted credentials. Fictional credentials (test.victim@gmail.com / a fictional password) were submitted on the cloned page. SET captured and logged both fields in real time on the attacker terminal.
 
-![Evidence](../assets/03/image5.png)
+![Evidence](../evidence/original/03/05-original.png)
 
 Step 6 — Closing the session and generating SET's own report. The harvester was stopped with Ctrl+C, which triggered SET to export its own XML activity report inside the Kali VM at /root/.set/reports/2026-12-11 05:26:49.203998.xml.
 
-![Evidence](../assets/03/image6.png)
+![Evidence](../evidence/original/03/06-original.png)
 
 ## 5. Results and Analysis
 
