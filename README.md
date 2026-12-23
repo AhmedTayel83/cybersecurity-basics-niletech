@@ -42,7 +42,7 @@ flowchart LR
 
 ```text
 ├── docs/            # Stage reports as readable Markdown (01–07)
-├── reports/         # Original stage reports (DOCX)
+├── reports/         # Stage reports (DOCX) + combined 71-page final documentation (PDF)
 ├── data/            # Asset inventory & risk workbooks as CSV
 ├── workbooks/       # Original workbooks (XLSX)
 ├── presentation/    # Final 11-slide presentation (PPTX)
