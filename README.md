@@ -71,3 +71,8 @@ All practical work was performed in an isolated VirtualBox lab with fictional ac
 | Ahmed Tayel Ibrahim Mohamed Abdelmoaty (Team Leader) | 412400039 |
 | Mohamed Hany Ibrahim Mohamed Abdelrahman | 412400632 |
 | Ahmed Sayed Nagy Mabrouk | 412400034 |
+
+
+## Executive Summary
+
+See [Executive Summary and Traceability Matrix](docs/08-executive-summary-traceability.md) for the one-page story linking every critical asset to its risk, attack, mitigation, implementation, and verification.
