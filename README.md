@@ -58,3 +58,16 @@ flowchart LR
 ## Safety note
 
 All practical work was performed in an isolated VirtualBox lab with fictional accounts and data only. No real systems, credentials, or users were targeted.
+
+
+## Team
+
+| Name | Student ID |
+|---|---|
+| Mohamed Mohsen Mohamed Rushdy Ghaly | 412400623 |
+| Mohamed Hesham Hassan | 412400636 |
+| Shahd Ahmed Abdelghany | 412400291 |
+| Sanaa Abdelaziz El-Desawy | 412400278 |
+| Ahmed Tayel Ibrahim Mohamed Abdelmoaty (Team Leader) | 412400039 |
+| Mohamed Hany Ibrahim Mohamed Abdelrahman | 412400632 |
+| Ahmed Sayed Nagy Mabrouk | 412400034 |
