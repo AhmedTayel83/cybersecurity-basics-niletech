@@ -36,7 +36,7 @@ Person 4 — Weak-Password Dictionary-Attack Simulation (Hydra)
 
 9. Assumptions and Limitations
 
-[INSERT DRIVE LINK BEFORE SUBMISSION — recorded practical demonstrations (Person 3 phishing + Person 4 weak-password attack)]
+Practical evidence: https://github.com/AhmedTayel83/cybersecurity-basics-niletech/tree/main/videos/person7 and original screenshots under evidence/original/
 
 10. Conclusion
 

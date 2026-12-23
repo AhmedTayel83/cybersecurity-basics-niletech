@@ -104,7 +104,7 @@ Ten screen recordings document configuration and tests. Upload them to Drive and
 | 09-audit-event-viewer.webm | Security events in Event Viewer |
 | 10-audit-policy-configuration.webm | Advanced audit policy configuration |
 
-[INSERT DRIVE LINK BEFORE SUBMISSION — Person 7 GPO and security-testing videos]
+Practical evidence: https://github.com/AhmedTayel83/cybersecurity-basics-niletech/tree/main/videos/person7 and original screenshots under evidence/original/
 
 # 7. Assumptions and Limitations
 

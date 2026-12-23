@@ -101,7 +101,7 @@ Verification of unusual requests (password resets, urgent logins) through a seco
 
 The practical SEToolkit demonstration confirms, in a controlled and fully isolated lab, how easily a credential-harvesting phishing page can be built and used to capture login data from an unsuspecting user. The exercise validates the Critical risk rating assigned by Person 2 to phishing attacks against NileTech's Microsoft 365 (AST-015) and employee accounts (AST-025), and reinforces that technical controls (MFA, email filtering) must be paired with ongoing employee security-awareness training, since the page itself required no advanced skill to produce.
 
-Practical demonstration video: [INSERT DRIVE LINK BEFORE SUBMISSION — the project requirements ask for the practical part to be recorded, uploaded to Drive, and linked in the documentation.]
+Practical evidence: https://github.com/AhmedTayel83/cybersecurity-basics-niletech/tree/main/videos/person7 and original screenshots under evidence/original/
 
 ## 8. Scope Confirmation and Limitations
 

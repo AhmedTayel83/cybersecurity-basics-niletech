@@ -136,7 +136,7 @@ Monitor and alert on repeated failed login attempts so an ongoing brute-force at
 
 The practical Hydra demonstration confirms, in a controlled and fully isolated lab, how quickly a weak and commonly-used password can be guessed by an automated tool with minimal effort or skill. It further shows that a simple, free, built-in rate-limiting control meaningfully slows such an attack, even though it cannot fully compensate for a weak password on its own. The exercise reinforces the Critical risk rating assigned by Person 2 to credential-based threats against AST-025 at NileTech, and supports the recommendation that strong password policies, rate-limiting/lockout, and MFA be deployed together as layered defences, with the password policy and lockout delivered through Active Directory in the next project stage.
 
-Practical demonstration video: [INSERT DRIVE LINK BEFORE SUBMISSION — the project requirements ask for the practical part to be recorded, uploaded to Drive, and linked in the documentation.]
+Practical evidence: https://github.com/AhmedTayel83/cybersecurity-basics-niletech/tree/main/videos/person7 and original screenshots under evidence/original/
 
 # 8. Scope Confirmation and Limitations
 
