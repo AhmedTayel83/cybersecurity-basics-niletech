@@ -48,8 +48,19 @@ flowchart LR
 ├── presentation/    # Final 11-slide presentation (PPTX)
 ├── scripts/         # Complete-AD-Provisioning.ps1
 ├── evidence/        # Original full screenshots, unedited, matching the recordings
+├── powerbi/         # Interactive Power BI dashboard (extract ZIP, open NileTech.pbip, Refresh)
 └── videos/person7/  # 10 GPO configuration & verification recordings
 ```
+
+## Power BI dashboard
+
+[`powerbi/`](powerbi/) holds an interactive two-page Power BI dashboard.
+Page 1 summarizes the security posture (28 assets, 3 critical risks,
+116 mitigation actions, 10 video tests) with risk/owner slicers; page 2 is
+the traceability matrix linking each serious risk to its mitigation,
+implementation, and verification. Extract
+`powerbi/NileTech-Security-Dashboard.zip`, open `NileTech.pbip` in Power BI
+Desktop, and click Refresh — the data is embedded, no external files needed.
 
 ## Scripts
 
